@@ -11,11 +11,11 @@ description: >-
 
 ```
 - [ ] 0. main 최신화 + 브랜치 (다른 세션이 메인 체크아웃을 쓰고 있으면 git worktree)
-- [ ] 1. docs/agent/STATE.md 「알려진 문제」 확인 → 증상·재현 조건 한 단락
+- [ ] 1. docs/agent/STATE.md 「알려진 문제」·docs/agent/LESSONS.md 확인 → 증상·재현 조건 한 단락
 - [ ] 2. 실패하는 테스트 작성 → 빨강 확인
 - [ ] 3. 최소 수정 (별건은 PR 「별건」에만)
 - [ ] 4. 재현 테스트 초록 + AGENTS.md §3 명령 전부 통과
-- [ ] 5. STATE.md 갱신 → PR (자동 티어: 검증 통과 시 머지)
+- [ ] 5. STATE.md 갱신 · 원인이 실수였으면 LESSONS.md 1줄 → PR (자동 티어: 검증 통과 시 머지)
 ```
 
 - `test/<주제>_test.dart`에 케이스 추가 → `flutter test test/<주제>_test.dart`로 빨강 확인. 목 데이터 저장소를 직접 테스트할 수 있으면 위젯보다 그쪽을 우선한다.

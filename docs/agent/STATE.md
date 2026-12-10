@@ -20,4 +20,5 @@
 | CI 없음 | PR 자동 검증 없음 | `.github/workflows` 없음 |
 
 ## 최근 변경 (최신 5건)
+- 2026-12-11 — 교훈 로그 `docs/agent/LESSONS.md` 도입(초기 항목: 실제 커밋·CI 근거), 읽는 순서·작업 종료 체크에 반영
 - 2026-12-11 — 에이전트 표준 도입: AGENTS.md 입구·STATE·decisions·fix-with-repro
